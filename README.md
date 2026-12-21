@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://i.pinimg.com/1200x/44/c0/c8/44c0c832a45acfeb0da960bfd2eda986.jpg" width="100%">
+  <img src="https://i.pinimg.com/736x/ed/38/32/ed383267b269bb8398c8a418a7931bcd.jpg" width="100%">
 </p>
 
 
