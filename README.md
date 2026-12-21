@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="">
+</p>
+
+
 <h1 align="center"> HI <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px" height="30px">, I'm Dasun </h1>
 
 - 👋 Hi, I’m Dasun Herath
