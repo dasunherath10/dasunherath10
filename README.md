@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://www.fightersgeneration.com/nz3/game/lastblade/lastblade2-forgotten-forest-stage.gif" width="100%">
+  <img src="https://web.archive.org/web/20090728104015im_/http://hk.geocities.com/keith0508/5.gif" width="100%">
 </p>
 
 
