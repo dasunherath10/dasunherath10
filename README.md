@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="[https://github.com/dasunherath10/dasunherath10/blob/main/22_22%20(@22hrr22min)%20on%20X.jpg?raw=true](https://github.com/dasunherath10/dasunherath10/blob/main/download%20(3).jpg?raw=true)">
+  <img src="https://github.com/dasunherath10/dasunherath10/blob/main/download%20(3).jpg?raw=true">
 </p>
 
 
