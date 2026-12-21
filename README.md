@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/dasunherath10/dasunherath10/blob/main/download%20(2).jpg?raw=true">
+  <img src="https://github.com/dasunherath10/dasunherath10/blob/main/download%20(2).jpg?raw=true" width="100%">
 </p>
 
 
